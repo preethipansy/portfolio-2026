@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Lakshmi Devi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .resume-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 4rem;
+            margin-top: 4rem;
+        }
+
+        @media (max-width: 768px) {
+            .resume-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+
+        .resume-section {
+            margin-bottom: 3rem;
+        }
+
+        .resume-label {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--text-color);
+            opacity: 0.7;
+        }
+
+        .resume-item {
+            margin-bottom: 2rem;
+            border-bottom: 1px solid var(--grid-line-color);
+            padding-bottom: 2rem;
+        }
+
+        .resume-role {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .resume-company {
+            font-family: var(--font-accent);
+            font-weight: 600;
+            font-style: italic;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .resume-date {
+            font-family: var(--font-body);
+            font-size: 0.9rem;
+            opacity: 0.6;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .resume-details {
+            list-style: none;
+        }
+
+        .resume-details li {
+            font-family: var(--font-body);
+            margin-bottom: 0.5rem;
+            line-height: 1.6;
+            position: relative;
+            padding-left: 1rem;
+        }
+
+        .resume-details li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: var(--text-color);
+        }
+
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .skill-tag {
+            border: 1px solid var(--text-color);
+            padding: 0.5rem 1rem;
+            font-family: var(--font-heading);
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Background Grid -->
+    <div class="bg-grid">
+        <div class="grid-line"></div>
+        <div class="grid-line"></div>
+        <div class="grid-line"></div>
+        <div class="grid-line"></div>
+        <div class="grid-line"></div>
+    </div>
+
+    <!-- Navigation -->
+    <div class="nav-corner nav-top-left">
+        <div class="logo-text"><a href="index.html" style="text-decoration:none; color:inherit;">PORTFOLIO
+                OF<br>LAKSHMI<br>DEVI</a></div>
+    </div>
+    <div class="nav-corner nav-top-right">
+        <button class="menu-btn" id="menuToggle">Menu</button>
+    </div>
+    <div class="nav-corner nav-bottom-left">
+        <div class="theme-switch" id="themeToggle"><span>Dark Mode</span></div>
+    </div>
+
+    <!-- Menu Overlay -->
+    <div class="menu-overlay" id="menuOverlay">
+        <ul class="menu-links">
+            <li><a href="index.html" class="menu-link">HOME</a></li>
+            <li><a href="about.html" class="menu-link">ABOUT</a></li>
+            <li><a href="works.html" class="menu-link">WORK</a></li>
+            <li><a href="contact.html" class="menu-link">CONTACT</a></li>
+        </ul>
+        <div class="social-links">
+            <a href="mailto:Preethi131125@gmail.com" class="social-link">EMAIL</a>
+            <a href="https://www.linkedin.com/in/lakshmi-devi-0b1229217/" target="_blank"
+                class="social-link">LINKEDIN</a>
+            <a href="tel:8667212231" class="social-link">PHONE</a>
+        </div>
+    </div>
+
+    <!-- Content -->
+    <main class="page-content fade-in">
+        <h1 class="section-title">ABOUT <span class="italic-accent">me</span></h1>
+
+        <div class="resume-grid">
+            <div class="resume-label">PROFILE</div>
+            <div class="resume-section">
+                <p style="font-family: var(--font-body); line-height: 1.8; font-size: 1.1rem;">
+                    Results-driven Web Developer/WordPress Specialist with 4+ years of experience delivering
+                    high-performing websites across WordPress, Shopify, HubSpot, Wix, and Webflow. Skilled in UI/UX
+                    design, SEO optimization, and cross-functional collaboration. Adept at building scalable,
+                    user-friendly digital solutions.
+                </p>
+            </div>
+
+            <div class="resume-label">EXPERIENCE</div>
+            <div class="resume-section">
+                <div class="resume-item">
+                    <h3 class="resume-role">Web Developer</h3>
+                    <span class="resume-company">Stan Ventures</span>
+                    <span class="resume-date">01/2024 - Present</span>
+                    <ul class="resume-details">
+                        <li>Developed and customized websites across multiple CMS platforms (HubSpot, Shopify, Wix,
+                            Webflow, WordPress).</li>
+                        <li>Implemented SEO strategies improving website performance.</li>
+                        <li>Collaborated with teams and clients to deliver scalable projects.</li>
+                    </ul>
+                </div>
+
+                <div class="resume-item">
+                    <h3 class="resume-role">WordPress Developer</h3>
+                    <span class="resume-company">Zonopact India Pvt. Ltd</span>
+                    <span class="resume-date">01/2023 - 12/2023</span>
+                    <ul class="resume-details">
+                        <li>Optimized website speed, responsiveness, and UX.</li>
+                        <li>Integrated chat, forms, and security systems.</li>
+                        <li>Used AI tools (ChatGPT, WriteSonic) for content creation.</li>
+                    </ul>
+                </div>
+
+                <div class="resume-item">
+                    <h3 class="resume-role">Senior Web Designer</h3>
+                    <span class="resume-company">Netbix Technologies</span>
+                    <span class="resume-date">06/2022 - 01/2023</span>
+                    <ul class="resume-details">
+                        <li>Designed UI/UX prototypes using Figma.</li>
+                        <li>Built websites using HTML, SCSS, WordPress.</li>
+                        <li>Managed content and layout planning.</li>
+                    </ul>
+                </div>
+
+                <div class="resume-item">
+                    <h3 class="resume-role">Front-End Developer</h3>
+                    <span class="resume-company">Superbotics</span>
+                    <span class="resume-date">11/2021 - 05/2022</span>
+                    <ul class="resume-details">
+                        <li>Built responsive websites and email templates.</li>
+                        <li>Contributed to Next.js development.</li>
+                        <li>Used GitHub for version control.</li>
+                    </ul>
+                </div>
+
+                <div class="resume-item">
+                    <h3 class="resume-role">Junior WordPress Developer</h3>
+                    <span class="resume-company">W3Squard</span>
+                    <span class="resume-date">01/2021 - 10/2021</span>
+                    <ul class="resume-details">
+                        <li>Developed WordPress websites using Elementor and Oxygen.</li>
+                        <li>Improved SEO through plugin management.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="resume-label">EDUCATION</div>
+            <div class="resume-section">
+                <div class="resume-item">
+                    <h3 class="resume-role">MCA</h3>
+                    <span class="resume-company">Alagappa University</span>
+                    <span class="resume-date">01/2021</span>
+                </div>
+                <div class="resume-item">
+                    <h3 class="resume-role">B.Sc (Computer Applications)</h3>
+                    <span class="resume-company">L.D.C</span>
+                    <span class="resume-date">01/2016</span>
+                </div>
+            </div>
+
+            <div class="resume-label">SKILLS</div>
+            <div class="resume-section">
+                <div class="skills-list">
+                    <span class="skill-tag">WordPress</span>
+                    <span class="skill-tag">HubSpot</span>
+                    <span class="skill-tag">Shopify</span>
+                    <span class="skill-tag">Next.js</span>
+                    <span class="skill-tag">HTML/CSS</span>
+                    <span class="skill-tag">SCSS</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">Figma</span>
+                    <span class="skill-tag">SEO</span>
+                    <span class="skill-tag">Git</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Works | Lakshmi Devi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .work-list {
+            list-style: none;
+            margin-top: 4rem;
+        }
+
+        .work-item {
+            border-bottom: 1px solid var(--grid-line-color);
+            transition: all 0.3s ease;
+        }
+
+        .work-link {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 3rem 0;
+            width: 100%;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .work-item:hover {
+            background-color: rgba(0, 0, 0, 0.02);
+            padding-left: 20px;
+        }
+
+        .work-title {
+            font-family: var(--font-heading);
+            font-size: clamp(2rem, 5vw, 4rem);
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .work-role {
+            font-family: var(--font-accent);
+            font-size: 1.2rem;
+            font-style: italic;
+        }
+
+        @media (max-width: 768px) {
+            .work-item {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Background Grid -->
+    <div class="bg-grid">
+        <div class="grid-line"></div>
+        <div class="grid-line"></div>
+        <div class="grid-line"></div>
+        <div class="grid-line"></div>
+        <div class="grid-line"></div>
+    </div>
+
+    <!-- Navigation -->
+    <div class="nav-corner nav-top-left">
+        <div class="logo-text"><a href="index.html" style="text-decoration:none; color:inherit;">PORTFOLIO
+                OF<br>LAKSHMI<br>DEVI</a></div>
+    </div>
+    <div class="nav-corner nav-top-right">
+        <button class="menu-btn" id="menuToggle">Menu</button>
+    </div>
+    <div class="nav-corner nav-bottom-left">
+        <div class="theme-switch" id="themeToggle"><span>Dark Mode</span></div>
+    </div>
+
+    <!-- Menu Overlay -->
+    <div class="menu-overlay" id="menuOverlay">
+        <ul class="menu-links">
+            <li><a href="index.html" class="menu-link">HOME</a></li>
+            <li><a href="about.html" class="menu-link">ABOUT</a></li>
+            <li><a href="works.html" class="menu-link">WORK</a></li>
+            <li><a href="contact.html" class="menu-link">CONTACT</a></li>
+        </ul>
+        <div class="social-links">
+            <a href="mailto:Preethi131125@gmail.com" class="social-link">EMAIL</a>
+            <a href="https://www.linkedin.com/in/lakshmi-devi-0b1229217/" target="_blank"
+                class="social-link">LINKEDIN</a>
+            <a href="tel:8667212231" class="social-link">PHONE</a>
+        </div>
+    </div>
+
+    <!-- Content -->
+    <main class="page-content fade-in">
+        <h1 class="section-title">SELECTED <span class="italic-accent">works</span></h1>
+
+        <ul class="work-list">
+            <li class="work-item">
+                <a href="https://zonopact.com/" target="_blank" class="work-link">
+                    <span class="work-title">Zonopact</span>
+                    <span class="work-role">Corporate Website ↗</span>
+                </a>
+            </li>
+            <li class="work-item">
+                <a href="https://www.stanventures.com/" target="_blank" class="work-link">
+                    <span class="work-title">Stan Ventures</span>
+                    <span class="work-role">Agency Website ↗</span>
+                </a>
+            </li>
+            <li class="work-item">
+                <a href="https://www.supergas.com/" target="_blank" class="work-link">
+                    <span class="work-title">Supergas</span>
+                    <span class="work-role">Industrial ↗</span>
+                </a>
+            </li>
+            <li class="work-item">
+                <a href="https://jaspropertycare.com/" target="_blank" class="work-link">
+                    <span class="work-title">Jas Property Care</span>
+                    <span class="work-role">Real Estate ↗</span>
+                </a>
+            </li>
+            <li class="work-item">
+                <a href="https://lset.uk/" target="_blank" class="work-link">
+                    <span class="work-title">LSET</span>
+                    <span class="work-role">Education ↗</span>
+                </a>
+            </li>
+            <li class="work-item">
+                <a href="https://www.uniware.net/" target="_blank" class="work-link">
+                    <span class="work-title">Uniware</span>
+                    <span class="work-role">Software ↗</span>
+                </a>
+            </li>
+            <li class="work-item">
+                <a href="https://www.sflworldwide.com/" target="_blank" class="work-link">
+                    <span class="work-title">SFL Worldwide</span>
+                    <span class="work-role">Logistics ↗</span>
+                </a>
+            </li>
+            <li class="work-item">
+                <a href="https://dreamialcontracting.com/" target="_blank" class="work-link">
+                    <span class="work-title">Dreamial</span>
+                    <span class="work-role">Contracting ↗</span>
+                </a>
+            </li>
+            <li class="work-item">
+                <a href="https://kaizeneventsdxb.com/" target="_blank" class="work-link">
+                    <span class="work-title">Kaizen Events</span>
+                    <span class="work-role">Events ↗</span>
+                </a>
+            </li>
+        </ul>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
